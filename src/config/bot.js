@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Custom Status", // required by Discord API, not shown in the client
-        state: "Now officially in Project Bike Life!",     // this is what people actually see
+        name: "Project BikeLife", // required by Discord API, not shown in the client
+        state: "We are now officially in Project Bike Life!",     // this is what people actually see
         type: 0,               // Custom
       },
     ],
