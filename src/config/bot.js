@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "Now officially in Project Bike Life <a:Check:1535834082108375050>",     // this is what people actually see
+        state: "Now officially in Project Bike Life!",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
