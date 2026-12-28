@@ -24,8 +24,8 @@ export const botConfig = {
     activities: [
       {
         name: "Project BikeLife", // required by Discord API, not shown in the client
-        state: "We are now officially in Project Bike Life!",     // this is what people actually see
-        type: 0,               // Custom
+        state: ".gg/954florida | Officially in Project BikeLife",     // this is what people actually see
+        type: 4,               // Custom
       },
     ],
   },
